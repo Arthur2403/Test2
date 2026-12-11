@@ -1,0 +1,42 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "UserManagement.Core/1.0.0": {
+        "dependencies": {
+          "Dapper": "2.1.100"
+        },
+        "runtime": {
+          "UserManagement.Core.dll": {}
+        }
+      },
+      "Dapper/2.1.100": {
+        "runtime": {
+          "lib/net10.0/Dapper.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.1.100.6272",
+            "localPath": "Dapper.dll"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UserManagement.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Dapper/2.1.100": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zKwgGfxkDIVLGU2WIsl57DwTgj17+fa5v0u2eiVMxU92GXN2fRIn2M8QMGtyGFrPSbVOYKgGFxAxEFL6CB9tTw==",
+      "path": "dapper/2.1.100",
+      "hashPath": "dapper.2.1.100.nupkg.sha512"
+    }
+  }
+}

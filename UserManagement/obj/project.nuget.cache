@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "PjExilKdgSY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\rombb\\source\\repos\\UserManagement\\UserManagement\\UserManagement.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\rombb\\.nuget\\packages\\dapper\\2.1.100\\dapper.2.1.100.nupkg.sha512"
+  ],
+  "logs": []
+}

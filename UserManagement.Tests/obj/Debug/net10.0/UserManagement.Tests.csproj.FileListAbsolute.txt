@@ -1,0 +1,8 @@
+C:\Users\rombb\source\repos\UserManagement\UserManagement.Tests\bin\Debug\net10.0\.msCoverageSourceRootsMapping_UserManagement.Tests
+C:\Users\rombb\source\repos\UserManagement\UserManagement.Tests\bin\Debug\net10.0\CoverletSourceRootsMapping_UserManagement.Tests
+C:\Users\rombb\source\repos\UserManagement\UserManagement.Tests\obj\Debug\net10.0\UserManagement.Tests.csproj.AssemblyReference.cache
+C:\Users\rombb\source\repos\UserManagement\UserManagement.Tests\obj\Debug\net10.0\UserManagement.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rombb\source\repos\UserManagement\UserManagement.Tests\obj\Debug\net10.0\UserManagement.Tests.AssemblyInfoInputs.cache
+C:\Users\rombb\source\repos\UserManagement\UserManagement.Tests\obj\Debug\net10.0\UserManagement.Tests.AssemblyInfo.cs
+C:\Users\rombb\source\repos\UserManagement\UserManagement.Tests\obj\Debug\net10.0\UserManagement.Tests.csproj.CoreCompileInputs.cache
+C:\Users\rombb\source\repos\UserManagement\UserManagement.Tests\obj\Debug\net10.0\UserManagement.Tests.sourcelink.json

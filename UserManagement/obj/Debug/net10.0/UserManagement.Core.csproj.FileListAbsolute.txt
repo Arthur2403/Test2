@@ -1,0 +1,14 @@
+C:\Users\rombb\source\repos\UserManagement\UserManagement\bin\Debug\net10.0\UserManagement.Core.deps.json
+C:\Users\rombb\source\repos\UserManagement\UserManagement\bin\Debug\net10.0\UserManagement.Core.dll
+C:\Users\rombb\source\repos\UserManagement\UserManagement\bin\Debug\net10.0\UserManagement.Core.pdb
+C:\Users\rombb\source\repos\UserManagement\UserManagement\obj\Debug\net10.0\UserManagement.Core.csproj.AssemblyReference.cache
+C:\Users\rombb\source\repos\UserManagement\UserManagement\obj\Debug\net10.0\UserManagement.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rombb\source\repos\UserManagement\UserManagement\obj\Debug\net10.0\UserManagement.Core.AssemblyInfoInputs.cache
+C:\Users\rombb\source\repos\UserManagement\UserManagement\obj\Debug\net10.0\UserManagement.Core.AssemblyInfo.cs
+C:\Users\rombb\source\repos\UserManagement\UserManagement\obj\Debug\net10.0\UserManagement.Core.csproj.CoreCompileInputs.cache
+C:\Users\rombb\source\repos\UserManagement\UserManagement\obj\Debug\net10.0\UserManagement.Core.sourcelink.json
+C:\Users\rombb\source\repos\UserManagement\UserManagement\obj\Debug\net10.0\UserManagement.Core.dll
+C:\Users\rombb\source\repos\UserManagement\UserManagement\obj\Debug\net10.0\refint\UserManagement.Core.dll
+C:\Users\rombb\source\repos\UserManagement\UserManagement\obj\Debug\net10.0\UserManagement.Core.pdb
+C:\Users\rombb\source\repos\UserManagement\UserManagement\obj\Debug\net10.0\ref\UserManagement.Core.dll
+C:\Users\rombb\source\repos\UserManagement\UserManagement\obj\Debug\net10.0\UserMana.E028A4F4.Up2Date
